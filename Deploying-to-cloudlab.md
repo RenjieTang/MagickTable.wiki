@@ -13,8 +13,10 @@ Accept the default parameters
 
 - clone code 
 `https://github.com/RenjieTang/MagickTable.git`
-:exclamation: Change path in html to public address of the box
-:exclamation: Check the path in ```tiler/views.py```
+
+> :exclamation: Change path in html to public address of the box
+
+> :exclamation: Check the path in ```tiler/views.py```
 
 - Switch to ```webservice``` branch and activate virtualenv
 `source magickTableEnv/bin/activate`
@@ -23,7 +25,8 @@ Accept the default parameters
 `pip3 install django pil`
 
 - copy apache conf to ```/etc/apache2/sites-available/```
-:exclamation: Check paths in the conf file
+
+> :exclamation: Check paths in the conf file
 
 - restart apache2 ```sudo service apache2 restart```
 
