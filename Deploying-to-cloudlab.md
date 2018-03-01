@@ -12,14 +12,16 @@ Accept the default parameters
 `sudo pip3 install django virtualenv`
 
 - clone code 
-`https://github.com/RenjieTang/MagickTable.git`
+`git clone https://github.com/RenjieTang/MagickTable.git`
 
 > :exclamation: Change path in html to public address of the box
 
 > :exclamation: Check the path in ```tiler/views.py```
 
 - Switch to ```webservice``` branch and activate virtualenv
-`source magickTableEnv/bin/activate`
+`git checkout webservice'
+`source magickTableEnv/bin/activate` or
+`virtualenv --python=python3 magickTableEnv`
 
 - install django
 `pip3 install django pil`
